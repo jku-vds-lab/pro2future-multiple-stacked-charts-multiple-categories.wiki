@@ -11,3 +11,5 @@ Specifies the size of an overlay rectangle in y-direction. At each position wher
 ## Tooltips
 Contains data that is displayed in a custom tooltip when hovering over a data point. The order of the tooltips matches the order of the data fields. Supported data types: numeric, date, text.
 ## Color Legend
+Text data that is used for creating a color mapping for data points. Each unique text value is mapped to a color and added to the color legend in the bottom of the visual. For plots that use this legend the data points are colored based on the corresponding text value specified here. Null values and empty strings are ignored.
+## Filter Legends
