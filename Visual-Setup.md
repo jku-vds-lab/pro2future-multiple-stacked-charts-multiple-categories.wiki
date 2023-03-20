@@ -18,3 +18,38 @@ This column supports numeric or text data that is used to filter all plots using
 This data column is used to draw a background over all plots in different colors. The unique values are mapped to a color and added to the legend at the bottom of the visual. The background is then drawn from the corresponding data point on the X-Axis to the next point.
 ## Groupings
 This column can be used to add Categories for grouping the rest of the data. The provided data is not used for any other purpose by the visual.
+
+# Format Pane
+## Axis Settings
+This settings card consists of a group for each data column in the [Plot Values](#plot-values) data field. For X-axis and Y-axis one of the following settings can be chosen:
+* None (no ticks and no labels)
+* Labels only
+* Ticks only
+* Ticks and labels
+
+## Axis Label Settings
+The labels for X-axis and Y-axis can be changed for each plot. The default is the data column name of the corresponding axis.
+## Color Settings
+All colors that affect the whole visual can be set here.
+### Vertical Ruler Color
+Sets the color of the line that is displayed on each plot for better orientation when hovering over a data point. 
+### Plot Overlay Color
+Color of the rectangles or lines that are drawn over the plots and explained in [Plot Overlay Length](#plot-overlay-length).
+### Horizontal Zero Line Color
+Sets the color of the line that is drawn when y value 0 is not at the position of the y-axis for one plot
+### Axis Break Line Color
+Sets the color of the dashed line that is drawn between two data points when they are further apart then specified in X-Axis Break Settings and X-axis break is enabled
+### Heatmap Color Scheme
+Sets the color scheme for the heatmap. 
+## General Settings
+Settings that affect the whole visual
+### Number of Heatmap Bins
+Sets the resolution of the heatmap. When set to 10 for example the domain of the X-axis is divided into 10 equal pieces that are used for binning.
+### Minimum plot height
+Sets the minimum height per plot in pixels. A scrollbar is added when this height cannot be fulfilled.
+### Tooltip Precision
+Sets the precision for numeric tooltip values.
+### Show 0-Line for Y-Axis
+Displays a horizontal line at position 0 when set to true. Color can be adjusted in color settings.
+## Legend Settings
+For each data column in 
