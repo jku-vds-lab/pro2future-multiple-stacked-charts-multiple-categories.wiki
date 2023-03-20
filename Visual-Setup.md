@@ -62,4 +62,8 @@ Choose if a plot is drawn as line plot or scatter plot.
 ### Plot Color
 Sets the color of data points and connecting lines.
 ### Use Legend Color
-When set to true 
+When set to true the data points are colored depending on the data specified in [Color Legend](#color-legend). For all points where [Color Legend](#color-legend) is null or an empty string the color specified in [Plot Color](#plot-color) is used.
+### Show Heatmap
+Displays a heatmap under the plot the shows the difference between the highest and lowest value of one bin. A color legend is added on the right side of the plot.
+## Plot Title Settings
+Sets the title that is displayed in the top left corner of each plot. The default value is the column name.
