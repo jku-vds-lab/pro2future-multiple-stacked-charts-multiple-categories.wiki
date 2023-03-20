@@ -77,3 +77,4 @@ Toggles if a horizontal dashed break line should be drawn between all data point
 ### Minimum Gap Size
 Specifies the minimum distance of two neighboring data points on the X-axis for drawing a break line between them. If X-axis is of type date the gap size is interpreted as secons. 
 ### Y-Axis Range Settings
+test
