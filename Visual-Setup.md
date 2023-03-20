@@ -53,3 +53,13 @@ Sets the precision for numeric tooltip values.
 Displays a horizontal line at position 0 when set to true. Color can be adjusted in color settings.
 ## Legend Settings
 For each data column in [Color Legend](#color-legend) and [Filter Legend](#filter-legends) the name can be set that is displayed in the legend at the bottom of the visual.
+## Plot Overlay Settings
+For each plot it can be chosen if it an overlay with rectangles or lines should be drawn with the data from [Plot Overlay Length](#plot-overlay-length) and [Plot Overlay Width](#plot-overlay-width)
+## Plot Settings
+Plot settings can be set individually for each plot.
+### Plot Type
+Choose if a plot is drawn as line plot or scatter plot.
+### Plot Color
+Sets the color of data points and connecting lines.
+### Use Legend Color
+When set to true 
