@@ -76,3 +76,4 @@ Switches from numeric or date X-scale to a linear X-scale where all data points 
 Toggles if a horizontal dashed break line should be drawn between all data points that are further apart than [Minimum Gap Size](#Minimum-Gap-Size) on the X-axis. This line makes it easier to see which points are far apart.
 ### Minimum Gap Size
 Specifies the minimum distance of two neighboring data points on the X-axis for drawing a break line between them. If X-axis is of type date the gap size is interpreted as secons. 
+### Y-Axis Range Settings
