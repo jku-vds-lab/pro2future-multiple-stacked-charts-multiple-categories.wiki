@@ -1,3 +1,5 @@
+This section explains which data fields are needed for the visual to work and which settings can be adapted in the format pane to customize the visual. 
+
 # Data Fields
 The visual has 9 data fields for different capabilities. For basic functionalities only the first two are needed
 ## X-Axis
@@ -75,6 +77,19 @@ Switches from numeric or date X-scale to a linear X-scale where all data points 
 ### Show Break Lines
 Toggles if a horizontal dashed break line should be drawn between all data points that are further apart than [Minimum Gap Size](#Minimum-Gap-Size) on the X-axis. This line makes it easier to see which points are far apart.
 ### Minimum Gap Size
-Specifies the minimum distance of two neighboring data points on the X-axis for drawing a break line between them. If X-axis is of type date the gap size is interpreted as secons. 
-### Y-Axis Range Settings
-test
+Specifies the minimum distance of two neighboring data points on the X-axis for drawing a break line between them. If X-axis is of type date the gap size is interpreted as seconds. 
+## Y-Axis Range Settings
+Customizes the Y-axis for each plot.
+### Fixed Minimum
+If enabled the bottom value of the Y-axis will be [Minimum Value](#minimum-value). When the toggle switch is off, the bottom value of the Y-axis will dynamically adapt to the lowest value visible. 
+### Minimum Value
+Sets the minimum Y-axis value of the plot. 
+### Fixed Maximum
+If enabled the top value of the Y-axis will be [Maximum Value](#maximum-value). When the toggle switch is off, the top value of the Y-axis will dynamically adapt to the highest value visible. 
+### Maximum Value
+Sets the maximum Y-axis value of the plot.
+## Zooming Settings
+### Enable Zoom
+Toggles if zooming and panning the X-axis is enabled
+### Maximum Zoom Factor
+Sets the maximum possible zoom factor. 
