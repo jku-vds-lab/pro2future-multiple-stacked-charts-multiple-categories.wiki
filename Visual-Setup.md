@@ -52,4 +52,4 @@ Sets the precision for numeric tooltip values.
 ### Show 0-Line for Y-Axis
 Displays a horizontal line at position 0 when set to true. Color can be adjusted in color settings.
 ## Legend Settings
-For each data column in [Color Legend](#color-legend) and [Filter Legend](#filter-legend) the name can be set that is displayed in the legend at the bottom of the visual.
+For each data column in [Color Legend](#color-legend) and [Filter Legend](#filter-legends) the name can be set that is displayed in the legend at the bottom of the visual.
