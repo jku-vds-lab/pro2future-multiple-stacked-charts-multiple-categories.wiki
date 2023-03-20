@@ -59,11 +59,20 @@ For each plot it can be chosen if it an overlay with rectangles or lines should 
 Plot settings can be set individually for each plot.
 ### Plot Type
 Choose if a plot is drawn as line plot or scatter plot.
+### Plot Title
+Sets the title that is displayed in the top left corner of each plot. The default value is the column name.
 ### Plot Color
 Sets the color of data points and connecting lines.
 ### Use Legend Color
 When set to true the data points are colored depending on the data specified in [Color Legend](#color-legend). For all points where [Color Legend](#color-legend) is null or an empty string the color specified in [Plot Color](#plot-color) is used.
 ### Show Heatmap
 Displays a heatmap under the plot the shows the difference between the highest and lowest value of one bin. A color legend is added on the right side of the plot.
-## Plot Title Settings
-Sets the title that is displayed in the top left corner of each plot. The default value is the column name.
+## Tooltip Title Settings
+For each data column in the [Tooltips](#tooltips) field a title can be defined that is displayed in the tooltip information next to the corresponding value when hovering over a data point. 
+## X-Axis Break Settings
+### Enable X-Axis Break
+Switches from numeric or date X-scale to a linear X-scale where all data points are equally distributed on the X-axis. This can be useful if there are large step sizes between some data points.
+### Show Break Lines
+Toggles if a horizontal dashed break line should be drawn between all data points that are further apart than [Minimum Gap Size](#Minimum-Gap-Size) on the X-axis. This line makes it easier to see which points are far apart.
+### Minimum Gap Size
+Specifies the minimum distance of two neighboring data points on the X-axis for drawing a break line between them. If X-axis is of type date the gap size is interpreted as secons. 
