@@ -25,7 +25,8 @@ This column can be used to add Categories for grouping the rest of the data. The
 ## Color Settings
 All colors that affect the whole visual can be set here.
 
-![Color Settings](colorsettings.png)
+<img src="colorsettings.png" width=100/>
+
 ### Vertical Ruler Color
 Sets the color of the line that is displayed on each plot for better orientation when hovering over a data point. 
 ### Plot Overlay Color
@@ -36,8 +37,12 @@ Sets the color of the line that is drawn when y value 0 is not at the position o
 Sets the color of the dashed line that is drawn between two data points when they are further apart then specified in X-Axis Break Settings and X-axis break is enabled
 ### Heatmap Color Scheme
 Sets the color scheme for the heatmap. 
+
 ## General Settings
 Settings that affect the whole visual
+
+<img src="generalsettings.png" width=120/>
+
 ### Number of Heatmap Bins
 Sets the resolution of the heatmap. When set to 10 for example the domain of the X-axis is divided into 10 equal pieces that are used for binning.
 ### Minimum plot height
@@ -48,10 +53,15 @@ Sets the precision for numeric tooltip values.
 Displays a horizontal line at position 0 when set to true. Color can be adjusted in color settings.
 ## Legend Settings
 For each data column in [categorical legend](#color-legend) and [Categorical Filters](#filter-legends) the name can be set that is displayed in the legend at the bottom of the visual.
-## Plot Overlay Settings
-For each plot it can be chosen if it an overlay with rectangles or lines should be drawn with the data from [Plot Overlay: Length](#plot-overlay-length) and [Plot Overlay: Width](#plot-overlay-width)
+
+<img src="legendsettings.png" width=120/>
+
+
 ## Plot Settings
 Plot settings can be set individually for each plot.
+
+<img src="plotsettings.png" width=120/>
+
 ### Plot Type
 Choose if a plot is drawn as line plot or scatter plot.
 ### Plot Title
@@ -62,8 +72,13 @@ Sets the color of data points and connecting lines.
 When set to true the data points are colored depending on the data specified in [categorical legend](#color-legend). For all points where [categorical legend](#color-legend) is null or an empty string the color specified in [Plot Color](#plot-color) is used.
 ### Show Heatmap
 Displays a heatmap under the plot the shows the difference between the highest and lowest value of one bin. A categorical legend is added on the right side of the plot.
+### Overlay Type
+For each plot it can be chosen if it an overlay with rectangles or lines should be drawn with the data from [Plot Overlay: Length](#plot-overlay-length) and [Plot Overlay: Width](#plot-overlay-width)
 ## Tooltip Title Settings
-For each data column in the [Tooltips](#tooltips) field a title can be defined that is displayed in the tooltip information next to the corresponding value when hovering over a data point. 
+For each data column in the [Tooltips](#tooltips) field a title can be defined that is displayed in the tooltip information next to the corresponding value when hovering over a data point.
+
+<img src="tooltipsettings.png" width=120/>
+
 ## Axis Settings
 This settings card consists of a group for each data column in the [Plot Values](#plot-values) data field. For X-axis and Y-axis one of the following settings can be chosen:
 * None (no ticks and no labels)
@@ -74,6 +89,9 @@ This settings card consists of a group for each data column in the [Plot Values]
 ## Axis Label Settings
 The labels for X-axis and Y-axis can be changed for each plot. The default is the data column name of the corresponding axis.
 ## X-Axis Break Settings
+
+<img src="axisbreaksettings.png" width=120/>
+
 ### Enable X-Axis Break
 Switches from numeric or date X-scale to a linear X-scale where all data points are equally distributed on the X-axis. This can be useful if there are large step sizes between some data points.
 ### Show Break Lines
@@ -91,6 +109,9 @@ If enabled the top value of the Y-axis will be [Maximum Value](#maximum-value). 
 ### Maximum Value
 Sets the maximum Y-axis value of the plot.
 ## Zooming Settings
+
+<img src="zoomingsettings.png" width=120/>
+
 ### Enable Zoom
 Toggles if zooming and panning the X-axis is enabled
 ### Maximum Zoom Factor
