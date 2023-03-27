@@ -19,3 +19,4 @@ The same can be done with the filters. Therefore in the screenshot only data poi
 
 <img src="filtering.png"/>
 
+https://user-images.githubusercontent.com/98895743/227990764-3ebb848e-4b7d-48c1-9d7f-81e92194e093.mp4
