@@ -3,7 +3,7 @@ Welcome to the Multiple Stacked Charts wiki!
 
 
 
-This visuals purpose is to make exploring data with the same X-Axis but different Y-Scales easier.
+This visual's purpose is to make exploring data with the same X-Axis but different Y-Scales easier.
 
 Instructions on how to set up the visual can be found under [Visual Setup](Visual-Setup). 
 
