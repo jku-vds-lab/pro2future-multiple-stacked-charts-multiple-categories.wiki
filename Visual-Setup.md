@@ -10,6 +10,8 @@ Data fields that contain y-Values. For each data field a separate plot is create
 Length data for creating overlay rectangles or lines for individual plots. Values must be numeric and specify the length of the rectangle in data points of the X-Axis. For example when the value 11 is specified at data position 8, an overlay rectangle is created from the position of the 8-th x-value until the position of the 19-th x-value. Null values are ignored
 ## Plot Overlay: Width
 Specifies the size of an overlay rectangle in y-direction. At each position where a numeric value was provided for [Plot Overlay: Length](#plot-overlay-length) the size in y-direction must be provided. All other values should be null.
+## Plot Overlay: Y-Position
+Specifies an optional y-position for the bottom line each rectangle. When no data is provided the rectangles start at 0.
 ## Tooltips
 Contains data that is displayed in a custom tooltip when hovering over a data point. The order of the tooltips matches the order of the data fields. Supported data types: numeric, date, text.
 ## Categorical Legend
@@ -79,6 +81,9 @@ Displays a heatmap under the plot that shows the difference between the highest 
 ### Overlay Type
 For each plot it can be chosen if an overlay with rectangles or lines should be drawn with the data from [Plot Overlay: Length](#plot-overlay-length) and [Plot Overlay: Width](#plot-overlay-width)
 
+### Plot Weight
+Sets a numeric weight for the plot to adjust the plot height. When set to 2 for example the plot has twice the height of a plot with weight 1. 
+
 ### X-Axis
 One of the following settings can be chosen to display at the X-Axis:
 * None (no ticks and no labels)
@@ -130,3 +135,6 @@ Toggles if zooming and panning on the X-axis is enabled.
 
 ### Maximum Zoom Factor
 Sets the maximum possible zoom factor. 
+
+### Save Zoom State
+Saves the zoom state of the visual when enabled so that it does not reset to the origin after making changes in the formatting pane or when selecting different data.
