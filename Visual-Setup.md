@@ -81,8 +81,8 @@ Displays a heatmap under the plot that shows the difference between the highest 
 ### Overlay Type
 For each plot it can be chosen if an overlay with rectangles or lines should be drawn with the data from [Plot Overlay: Length](#plot-overlay-length) and [Plot Overlay: Width](#plot-overlay-width)
 
-### Plot Weight
-Sets a numeric weight for the plot to adjust the plot height. When set to 2 for example the plot has twice the height of a plot with weight 1. 
+### Plot Height Factor
+Sets a numeric factor each plot to adjust the plot height. When set to 2 for example the plot has twice the height of a plot with height factor 1. 
 
 ### X-Axis
 One of the following settings can be chosen to display at the X-Axis:
