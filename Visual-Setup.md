@@ -11,7 +11,7 @@ Length data for creating overlay rectangles or lines for individual plots. Value
 ## Plot Overlay: Width
 Specifies the size of an overlay rectangle in y-direction. At each position where a numeric value was provided for [Plot Overlay: Length](#plot-overlay-length) the size in y-direction must be provided. All other values should be null.
 ## Plot Overlay: Y-Position
-Specifies an optional y-position for the bottom line each rectangle. When no data is provided the rectangles start at 0.
+Specifies an optional y-position for the bottom line of each rectangle. When no data is provided the rectangles start at 0.
 ## Tooltips
 Contains data that is displayed in a custom tooltip when hovering over a data point. The order of the tooltips matches the order of the data fields. Supported data types: numeric, date, text.
 ## Categorical Legend
