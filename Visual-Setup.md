@@ -37,6 +37,19 @@ Color of the rectangles or lines that are drawn over the plots and explained in 
 Sets the color of the line that is drawn when the lowest value on the Y-scale is smaller than 0 for one plot.
 ### Axis Break Line Color
 Sets the color of the dashed line that is drawn between two data points when they are further apart then specified in [X-Axis Break Settings](#x-axis-break-settings) and X-axis break is enabled.
+
+### Categorical Legend Colors
+Sets the colors for the categorical legend in JSON format.
+
+Example: 
+```json
+{ "Category 1": "#00FFFF","Category 2": "magenta"}
+```
+All categories not specified here get the  color from a default color mapping.
+
+### Visual Background Colors
+Specifies the colors for the visual background categories. The data format and mapping is the same as in [Categorical Legend Colors](#categorical-legend-colors).
+
 ### Heatmap Color Scheme
 Sets the color scheme for all displayed heatmaps in the visual. 
 
