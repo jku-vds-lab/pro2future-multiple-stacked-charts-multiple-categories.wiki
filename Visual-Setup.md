@@ -74,8 +74,12 @@ Choose if a plot is drawn as line plot or scatter plot.
 ### Plot Color
 Sets the color of data points and connecting lines.
 
-### Use Legend Color
-When set to true the data points are colored depending on the Category specified in [Categorical Legend](#categorical-legend). For all points where [Categorical Legend](#categorical-legend) is null or an empty string the color specified in [Plot Color](#plot-color) is used.
+### Categorical Legend Color
+Sets the categorical legend data column. 
+
+When set to a column the data points are colored depending on the corresponding Category specified in [Categorical Legend](#categorical-legend). For all points where [Categorical Legend](#categorical-legend) is null or an empty string the color specified in [Plot Color](#plot-color) is used. A legend is added to the right of the plot.
+
+When set to "None" no legend color is used.
 ### Show Heatmap
 Displays a heatmap under the plot that shows the difference between the highest and lowest value of one bin. A heatmap legend is added on the right side of the plot.
 ### Overlay Type
