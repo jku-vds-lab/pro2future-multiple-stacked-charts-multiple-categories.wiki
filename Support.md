@@ -1,1 +1,1 @@
-If you have any questions or encounter a bug in the visual, please open an [issue](https://github.com/jku-vds-lab/pro2future-multiple-stacked-charts/issues) or write an email to admin@pro2future.at
+If you have any questions or encounter a bug in the visual, please open an [issue](https://github.com/jku-vds-lab/pro2future-multiple-stacked-charts-multiple-categories/issues)
