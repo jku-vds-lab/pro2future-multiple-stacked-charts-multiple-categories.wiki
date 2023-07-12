@@ -1,13 +1,11 @@
-Welcome to the Multiple Stacked Charts wiki!
+Welcome to the Multiple Stacked Charts Multiple Categories wiki!
 
 
 
 
-This visual's purpose is to make exploring data with the same X-Axis but different Y-Scales easier.
+This visual is a fork of [Multiple Stacked Charts](https://github.com/jku-vds-lab/pro2future-multiple-stacked-charts) that supports different categorical legends for each plot. 
 
 Instructions on how to set up the visual can be found under [Visual Setup](Visual-Setup). 
 
 Examples of what can be done with the visual can be found under [Visual Exploration](Visual-Exploration).
-
-https://user-images.githubusercontent.com/98895743/227990764-3ebb848e-4b7d-48c1-9d7f-81e92194e093.mp4
 
