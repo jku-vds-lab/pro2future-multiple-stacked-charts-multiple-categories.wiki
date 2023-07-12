@@ -9,9 +9,11 @@ Data fields that contain y-Values. For each data field a separate plot is create
 ## Plot Overlay: Length
 Length data for creating overlay rectangles or lines for individual plots. Values must be numeric and specify the length of the rectangle in data points of the X-Axis. For example when the value 11 is specified at data position 8, an overlay rectangle is created from the position of the 8-th x-value until the position of the 19-th x-value. Null values are ignored
 ## Plot Overlay: Width
-Specifies the size of an overlay rectangle in y-direction. At each position where a numeric value was provided for [Plot Overlay: Length](#plot-overlay-length) the size in y-direction must be provided. All other values should be null.
+Specifies the size of an overlay rectangle in y-direction. At each position where a numeric value was provided for [Plot Overlay: Length](#plot-overlay-length) the size in y-direction must be provided. All other values should be null. Multiple data columns can be provided for different rectangles in different plots.
 ## Plot Overlay: Y-Position
 Specifies an optional y-position for the bottom line of each rectangle. When no data is provided the rectangles start at 0.
+## Plot Overlay: Category
+Specifies a category that can be used to color the plot overlay rectangles for a specific plot. For example when the column consists of "A" and "B" the plot overlays where "A" is at the same position as a value in [Plot Overlay: Length](#plot-overlay-length), the corresponding rectangle will be colored in red and for "B" in blue.
 ## Tooltips
 Contains data that is displayed in a custom tooltip when hovering over a data point. The order of the tooltips matches the order of the data fields. Supported data types: numeric, date, text.
 ## Categorical Legend
@@ -97,6 +99,15 @@ When set to "None" no legend color is used.
 Displays a heatmap under the plot that shows the difference between the highest and lowest value of one bin. A heatmap legend is added on the right side of the plot.
 ### Overlay Type
 For each plot it can be chosen if an overlay with rectangles or lines should be drawn with the data from [Plot Overlay: Length](#plot-overlay-length) and [Plot Overlay: Width](#plot-overlay-width)
+
+### Overlay Width Column
+Sets the column to use for the y-dimension of overlay rectangles. Column names correspond to the data fields specified in [Plot Overlay: Width](#plot-overlay-width).
+
+### Center Overlay
+Centers the plot overlay rectangle on the y-Axis if enabled. This means that all rectangles are shifted by minus half of their magnitude on the y-axis. All data points of the corresponding plot are shifted by the same amount.
+
+### Overlay Category
+Specifies a data column of [Plot Overlay: Category](#plot-overlay-category) that is used to color the overlay rectangles. If "None" is selected, the rectangles have no fill color.
 
 ### Plot Height Factor
 Sets a numeric factor each plot to adjust the plot height. When set to 2 for example the plot has twice the height of a plot with height factor 1. 
