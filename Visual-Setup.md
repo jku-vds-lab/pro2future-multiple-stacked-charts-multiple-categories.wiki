@@ -104,7 +104,7 @@ For each plot it can be chosen if an overlay with rectangles or lines should be 
 Sets the column to use for the y-dimension of overlay rectangles. Column names correspond to the data fields specified in [Plot Overlay: Width](#plot-overlay-width).
 
 ### Center Overlay
-Centers the plot overlay rectangle on the y-Axis if enabled. This means that all rectangles are shifted by minus half of their magnitude on the y-axis. All data points of the corresponding plot are shifted by the same amount.
+Centers the plot overlay rectangle on the y-Axis if enabled. This means that all rectangles are shifted by minus half of their magnitude on the y-axis. All data points of the corresponding plot are shifted along with the corresponding rectangle.
 
 ### Overlay Category
 Specifies a data column of [Plot Overlay: Category](#plot-overlay-category) that is used to color the overlay rectangles. If "None" is selected, the rectangles have no fill color.
