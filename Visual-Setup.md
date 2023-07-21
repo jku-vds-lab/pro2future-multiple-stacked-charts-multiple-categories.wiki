@@ -96,7 +96,7 @@ When set to a column the data points are colored depending on the corresponding 
 
 When set to "None" no legend color is used.
 ### Show Heatmap
-Displays a heatmap under the plot that shows the difference between the highest and lowest value of one bin. A heatmap legend is added on the right side of the plot.
+Displays a heatmap under the plot that shows the sum of categorical legend values in each bin if the legend values are numerical. Otherwise the sum of the values on y-axis are schown. A heatmap legend is added on the right side of the plot.
 ### Overlay Type
 For each plot it can be chosen if an overlay with rectangles or lines should be drawn with the data from [Plot Overlay: Length](#plot-overlay-length) and [Plot Overlay: Width](#plot-overlay-width)
 
